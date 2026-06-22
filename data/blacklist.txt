@@ -1,0 +1,18 @@
+# Known phishing/malicious domains - one per line
+phishing-site.com
+malware-download.net
+fake-paypal.com
+login-amazon-secure.com
+account-google-verify.com
+bankofamerica-secure-login.com
+paypal-account-update.com
+apple-id-verify.net
+microsoft-support-alert.com
+irs-tax-refund.com
+netflix-billing-update.com
+secure-chase-bank.com
+update-your-info.com
+verify-account-now.net
+suspicious-redirect.ru
+free-bitcoin-generator.com
+prize-winner-claim.com
